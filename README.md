@@ -109,6 +109,23 @@ Data & Business Analyst | Business Intelligence | Data Science & AI
 
 MBA in Global Hospitality Management
 
+## Project Screenshots
+
+### Employee Payroll & Overtime Analysis
+
+![Employee Payroll Analysis](business-analysis-projects/employee-payroll-and-overtime-analysis.png)
+
+### Restaurant Revenue Analysis
+
+![Restaurant Revenue Analysis - Sheet 1](business-analysis-projects/restaurant-revenue-analysis-sheet-1.png)
+
+![Restaurant Revenue Analysis - Sheet 2](business-analysis-projects/restaurant-revenue-analysis-sheet-2.png)
+
+### Sales Report Analysis
+
+![Sales Report Analysis](business-analysis-projects/sales-report-analysis.png)
+
+
 - [LinkedIn](https://www.linkedin.com/in/aneke-lawrence-2b0875105/)
 - [GitHub](https://github.com/AnekeLawrence)
 
