@@ -113,17 +113,16 @@ MBA in Global Hospitality Management
 
 ### Employee Payroll & Overtime Analysis
 
-![Employee Payroll Analysis](business-analysis-projects/employee-payroll-and-overtime-analysis.png)
+![Employee Payroll Analysis](business-analysis-projects/employee-payroll-and-overtime-analysis2.png)
 
 ### Restaurant Revenue Analysis
 
-![Restaurant Revenue Analysis - Sheet 1](business-analysis-projects/restaurant-revenue-analysis-sheet-1.png)
-
-![Restaurant Revenue Analysis - Sheet 2](business-analysis-projects/restaurant-revenue-analysis-sheet-2.png)
+![Restaurant Revenue Analysis](business-analysis-projects/restaurant%20revenue%202.png)
 
 ### Sales Report Analysis
 
-![Sales Report Analysis](business-analysis-projects/sales-report-analysis.png)
+![Sales Report Analysis](business-analysis-projects/sales%20report%202.png)
+
 
 
 - [LinkedIn](https://www.linkedin.com/in/aneke-lawrence-2b0875105/)
