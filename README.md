@@ -2,74 +2,116 @@
 
 ## Project Overview
 
-This repository showcases a collection of practical spreadsheet projects developed using Microsoft Excel and Google Sheets, demonstrating analytical thinking, data management, business reporting and problem-solving skills.
+This repository showcases a collection of practical spreadsheet projects demonstrating data analysis, business intelligence, financial analysis, operational reporting, data management and business decision-making using Microsoft Excel and Google Sheets.
 
-The projects cover business, financial, sales and operational analysis, alongside practical applications of spreadsheet functions and formulas.
+The projects demonstrate the application of spreadsheet tools and analytical techniques to practical business scenarios.
 
-## Project Portfolio
-
-| Project | Analytical Focus |
-|---|---|
-| Car Database Project | Data management and organisation |
-| Career Decisions | Decision-making analysis |
-| Balance Sheet Analysis | Financial analysis and conditional logic |
-| Coca-Cola INDEX MATCH | Data lookup and retrieval |
-| Sales Report | Sales performance and business reporting |
-| Gradebook | Performance tracking and reporting |
-| Annual Cost of Owning a Pet | Cost analysis and budgeting |
-| Restaurant Revenue | Revenue and business analysis |
-
-## Technical Skills Demonstrated
-
-- Data cleaning and preparation
-- Data organisation and management
-- Financial and cost analysis
-- Sales and revenue reporting
-- Business decision-making
-- Spreadsheet modelling
-- Data visualisation
-- Conditional logic and calculations
-- Data lookup and retrieval
-
-## Excel Functions and Formulas
-
-- VLOOKUP
-- XLOOKUP
-- INDEX and MATCH
-- IF and IFERROR
-- LEFT and RIGHT
-- SEQUENCE
-- Date and time functions
-
-## Tools and Technologies
+## Tools & Technologies
 
 - Microsoft Excel
 - Google Sheets
-- OpenDocument Spreadsheet (ODS)
-- Excel Workbook (XLSX)
+- LibreOffice Calc
+- Spreadsheet Modelling
+- Data Cleaning and Transformation
+- Data Visualisation
+- Business and Financial Reporting
 
-## Repository Objectives
+## 1. Business Analysis Projects
 
-- Transform raw data into meaningful business information.
-- Apply spreadsheet functions to practical analytical problems.
-- Develop structured reports to support business decisions.
-- Demonstrate proficiency in spreadsheet-based data analysis.
-- Build a strong foundation for advanced business intelligence and data analytics.
+[Explore Business Analysis Projects](./business-analysis-projects/)
 
-## About the Author
+| Project | Analytical Focus |
+|---|---|
+| [Employee Payroll & Overtime Analysis](./business-analysis-projects/employee-payroll-and-overtime-analysis.xlsx) | Payroll calculations, overtime analysis and labour costs |
+| [Annual Pet Ownership Cost Analysis](./business-analysis-projects/annual-pet-ownership-cost-analysis.ods) | Cost analysis and budgeting |
+| [Balance Sheet Analysis](./business-analysis-projects/balance-sheet-if-functions.ods) | Financial analysis and conditional logic |
+| [Car Database Analysis](./business-analysis-projects/car-database-analysis.ods) | Data management and organisation |
+| [Career Decision Analysis](./business-analysis-projects/career-decision-analysis.ods) | Decision-making and comparative analysis |
+| [Employee Performance Assessment](./business-analysis-projects/employee-performance-assessment.ods) | Performance evaluation and reporting |
+| [Restaurant Revenue Analysis](./business-analysis-projects/restaurant-revenue-analysis.ods) | Revenue analysis and operational reporting |
+| [Sales Report Analysis](./business-analysis-projects/sales-report-analysis.ods) | Sales performance and business reporting |
+
+## 2. Excel Functions & Formulas
+
+[Explore Excel Functions and Formulas](./excel-functions-and-formulas/)
+
+This section demonstrates practical applications of spreadsheet functions, including:
+
+- VLOOKUP and XLOOKUP
+- INDEX and MATCH
+- IF and IFERROR
+- Date and time functions
+- Text manipulation functions
+- SEQUENCE functions
+- Mathematical and statistical functions
+- Relative and absolute cell references
+
+## Featured Project: Employee Payroll & Overtime Analysis
+
+A spreadsheet-based payroll model designed to calculate and analyse employee wages, overtime bonuses, weekly earnings and monthly payroll expenditure.
+
+### Key Features
+
+- Hourly wage calculations
+- Weekly working hours analysis
+- Overtime bonus calculations
+- Weekly and monthly payroll reporting
+- Automated spreadsheet formulas
+- Maximum, minimum, average and total payroll calculations
+
+### Project Results
+
+| Metric | Result |
+|---|---:|
+| Employees | 17 |
+| Reporting periods | 5 |
+| Total January payroll | $61,701.23 |
+| Average employee monthly pay | $3,629.48 |
+| Highest employee monthly pay | $10,327.50 |
+| Lowest employee monthly pay | $1,462.80 |
+
+[Download Payroll Analysis Project](./business-analysis-projects/employee-payroll-and-overtime-analysis.xlsx)
+
+## Core Analytical Competencies
+
+- Data Analysis
+- Business Analysis
+- Financial Analysis
+- Payroll Analysis
+- Data Cleaning and Validation
+- Sales and Revenue Analysis
+- Operational Reporting
+- Spreadsheet Automation
+- Business Decision Support
+- Analytical Problem-Solving
+
+## Repository Structure
+
+    excel-google-sheets-data-analytics/
+    ├── business-analysis-projects/
+    ├── excel-functions-and-formulas/
+    └── README.md
+
+## How to Explore the Projects
+
+1. Open the relevant project folder.
+2. Select and download the spreadsheet.
+3. Open it using Microsoft Excel or LibreOffice Calc.
+4. Explore the data, formulas, calculations and analytical outputs.
+
+The repository contains both XLSX and ODS spreadsheet formats.
+
+## Author
 
 **Aneke Lawrence Eze**
 
-Data & Business Analyst | Business Intelligence | MBA | Data Science & AI Student
+Data & Business Analyst | Business Intelligence | Data Science & AI
 
-Passionate about transforming data into actionable insights that support business performance, operational efficiency and informed decision-making.
-
-## Connect With Me
+MBA in Global Hospitality Management
 
 - [LinkedIn](https://www.linkedin.com/in/aneke-lawrence-2b0875105/)
 - [GitHub](https://github.com/AnekeLawrence)
 
 ---
 
-Turning Data into Insights. Building Smarter Solutions.
-
+This portfolio demonstrates my commitment to continuous professional development and the application of data analytics to practical business challenges.
